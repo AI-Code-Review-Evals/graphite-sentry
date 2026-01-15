@@ -137,7 +137,7 @@
     "@sentry/node": "6.4.0",
     "@size-limit/preset-small-lib": "^4.10.2",
     "@storybook/addon-a11y": "^6.2.9",
-    "@storybook/addon-actions": "^6.2.9",
+    "@storybook/addon-actions": "^9.0.8",
     "@storybook/addon-essentials": "^6.2.9",
     "@storybook/addon-storysource": "^6.2.9",
     "@storybook/addons": "^6.2.9",
